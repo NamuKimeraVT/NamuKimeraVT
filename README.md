@@ -4,23 +4,73 @@
 
 I am a multidisciplinary VTuber specializing in digital illustration, concept art, video and audio editing, motion graphics, VFX, and Game and Software development. I'm the CEO of NamuVT Studios.
 
+---
+
+🔭 I’m currently working on ...
+
+  - Future YouTube Courses
+      - Programming Logic (Using Pure C#)
+      - Godot 4
+      - Krita
+      - Pixel Art
+      - Unity 6
+      - Web App
+      - Game Simulations
+          - LVL 1
+          - LVL 2
+          - LVL 3
+      - Languajes
+          - JavaScript
+          - TypeScript
+          - C#
+          - Python
+
+  - Future YouTube Tutorials
+      - Design Patterns Game Development
+      - Pillars of Object-Oriented Programming
+      - D.R.Y Principle
+      - S.O.L.I.D Principle
+
+  - NVTS Ecosystem
+    - PhotoMania (Actually)
+    - Vectorize
+    - Premiere Surprise
+    - Multi Encoder
+    - MixerDAW
+    - FusionFX
+    - Game Engine
+    - Simulations Engine
+    - Pixelize
+    - Designer
+    - Symphony
+    - OVEN
+
+---
+
 🌱 I’m currently learning:
 
-- FL Studio
-- Live2D
-- Substance 3D Designer
-- Substance 3D Painter
-- Toon Boom Harmony
+  - FL Studio
+  - Live2D
+  - Substance 3D Designer
+  - Substance 3D Painter
+  - Toon Boom Harmony
+
+---
 
 📫 How to reach me: (Namuquimera@gmail.com)
+
+---
 
 😄 Pronouns:
 
 - he
 - him
 
-## [YouTube Channel](https://www.youtube.com/channel/UC1dlYz5mq8Rai8eLq1aN7Gg)
-## [Courses Namu Project](https://docs.google.com/spreadsheets/d/1V0nh4qQU984kpncfA-F1VG295ANS2HKlFIjLGn-LIsw/edit?gid=716934599#gid=716934599)
+---
+
+[YouTube Channel](https://www.youtube.com/channel/UC1dlYz5mq8Rai8eLq1aN7Gg)
+
+[Courses Namu Project](https://docs.google.com/spreadsheets/d/1V0nh4qQU984kpncfA-F1VG295ANS2HKlFIjLGn-LIsw/edit?gid=716934599#gid=716934599)
 
 <!--
 **NamuKimeraVT/NamuKimeraVT** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
