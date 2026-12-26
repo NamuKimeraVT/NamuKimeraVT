@@ -37,7 +37,7 @@ I am a multidisciplinary VTuber specializing in digital illustration, concept ar
       - BIM
       - CAD
       - Civil
-      - CodexZ
+      - CodeZ
       - Deck
       - Designer
       - Docs
