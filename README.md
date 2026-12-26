@@ -14,6 +14,7 @@ I am a multidisciplinary VTuber specializing in digital illustration, concept ar
       - Krita
       - Pixel Art
       - Unity 6
+      - NVTS Ecosystem Programs
       - Web App
       - Game Simulations
           - LVL 1
