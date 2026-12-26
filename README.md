@@ -31,19 +31,36 @@ I am a multidisciplinary VTuber specializing in digital illustration, concept ar
       - D.R.Y Principle
       - S.O.L.I.D Principle
 
-  - NVTS Ecosystem
-    - PhotoMania (Actually)
-    - Vectorize
-    - Premiere Surprise
-    - Multi Encoder
-    - MixerDAW
-    - FusionFX
-    - Game Engine
-    - Simulations Engine
-    - Pixelize
-    - Designer
-    - Symphony
-    - OVEN
+  - Projects:
+    - NVTS Ecosystem:
+      - BIM
+      - CAD
+      - Civil
+      - CodexZ
+      - Deck
+      - Designer
+      - Docs
+      - FigUI
+      - FusionFX
+      - Launcher
+      - Light
+      - Matrix
+      - Multi Encoder
+      - MixerDAW
+      - Namu Engine
+      - OVEN
+      - PDF
+      - PhotoMania
+      - Pixelize
+      - Premiere Surprise
+      - Prototype
+      - Shared Core
+      - Shared UI
+      - Sheets
+      - Simulation Engine
+      - Symphony
+      - Vectorize
+      - Works
 
 ---
 
