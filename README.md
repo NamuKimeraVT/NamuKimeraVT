@@ -33,6 +33,7 @@ I am a multidisciplinary VTuber specializing in digital illustration, concept ar
 
   - Projects:
     - NVTS Ecosystem:
+      - ActionREC
       - BIM
       - CAD
       - Civil
